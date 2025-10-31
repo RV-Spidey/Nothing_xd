@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Store - Digital Products</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-gradient"></div>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <h1>
+                    <img src="logo.jpg" alt="Nothing_xd Logo" class="logo-img">
+                    Nothing_xd
+                </h1>
+                <p class="subtitle">Premium subscriptions at unbeatable prices</p>
+            </div>
+        </header>
+
+        <div class="products-grid">
+            <!-- YouTube Premium -->
+            <div class="product-card" onclick="redirectToWhatsApp('YouTube Premium - 1 Month', '₹20')">
+                <div class="card-header">
+                    <div class="product-icon-wrapper">
+                        <img src="https://logo.clearbit.com/youtube.com" alt="YouTube Premium" class="product-icon" onerror="this.src='https://cdn-icons-png.flaticon.com/512/1384/1384060.png'">
+                    </div>
+                    <div class="badge">Popular</div>
+                </div>
+                <div class="card-body">
+                    <h2>YouTube Premium</h2>
+                    <p class="duration">1 Month Subscription</p>
+                    <div class="features">
+                        <span class="feature">Ad-free videos</span>
+                        <span class="feature">Offline downloads</span>
+                        <span class="feature">Background play</span>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="price-container">
+                        <span class="currency">₹</span>
+                        <span class="price">20</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <button class="buy-btn">
+                        <span>Buy Now</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Amazon Prime - 1 Month -->
+            <div class="product-card" onclick="redirectToWhatsApp('Amazon Prime - 1 Month', '₹30')">
+                <div class="card-header">
+                    <div class="product-icon-wrapper">
+                        <img src="https://logo.clearbit.com/amazon.com" alt="Amazon Prime" class="product-icon" onerror="this.src='https://cdn-icons-png.flaticon.com/512/888/888857.png'">
+                    </div>
+                    <div class="badge">Popular</div>
+                </div>
+                <div class="card-body">
+                    <h2>Amazon Prime</h2>
+                    <p class="duration">1 Month Subscription</p>
+                    <div class="features">
+                        <span class="feature">Prime Video access</span>
+                        <span class="feature">Free delivery</span>
+                        <span class="feature">Prime Music included</span>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="price-container">
+                        <span class="currency">₹</span>
+                        <span class="price">30</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <button class="buy-btn">
+                        <span>Buy Now</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Amazon Prime - 6 Months -->
+            <div class="product-card" onclick="redirectToWhatsApp('Amazon Prime - 6 Months', '₹100')">
+                <div class="card-header">
+                    <div class="product-icon-wrapper">
+                        <img src="https://logo.clearbit.com/amazon.com" alt="Amazon Prime" class="product-icon" onerror="this.src='https://cdn-icons-png.flaticon.com/512/888/888857.png'">
+                    </div>
+                    <div class="badge best-value">Best Value</div>
+                </div>
+                <div class="card-body">
+                    <h2>Amazon Prime</h2>
+                    <p class="duration">6 Months Subscription</p>
+                    <div class="features">
+                        <span class="feature">Prime Video access</span>
+                        <span class="feature">Free delivery</span>
+                        <span class="feature">Prime Music included</span>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="price-container">
+                        <span class="currency">₹</span>
+                        <span class="price">100</span>
+                        <span class="period">/6 months</span>
+                    </div>
+                    <button class="buy-btn">
+                        <span>Buy Now</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Sony LIV -->
+            <div class="product-card" onclick="redirectToWhatsApp('Sony LIV - 1 Month', '₹40')">
+                <div class="card-header">
+                    <div class="product-icon-wrapper">
+                        <img src="https://logo.clearbit.com/sonyliv.com" alt="Sony LIV" class="product-icon" onerror="this.src='https://cdn-icons-png.flaticon.com/512/732/732228.png'">
+                    </div>
+                </div>
+                <div class="card-body">
+                    <h2>Sony LIV</h2>
+                    <p class="duration">1 Month Subscription</p>
+                    <div class="features">
+                        <span class="feature">Live sports & shows</span>
+                        <span class="feature">HD quality streaming</span>
+                        <span class="feature">Original content</span>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="price-container">
+                        <span class="currency">₹</span>
+                        <span class="price">40</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <button class="buy-btn">
+                        <span>Buy Now</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Hoichoi -->
+            <div class="product-card" onclick="redirectToWhatsApp('Hoichoi - 1 Month', '₹40')">
+                <div class="card-header">
+                    <div class="product-icon-wrapper">
+                        <img src="https://logo.clearbit.com/hoichoi.tv" alt="Hoichoi" class="product-icon" onerror="this.src='https://cdn-icons-png.flaticon.com/512/2965/2965879.png'">
+                    </div>
+                </div>
+                <div class="card-body">
+                    <h2>Hoichoi</h2>
+                    <p class="duration">1 Month Subscription</p>
+                    <div class="features">
+                        <span class="feature">Bengali content library</span>
+                        <span class="feature">Original series</span>
+                        <span class="feature">HD streaming</span>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="price-container">
+                        <span class="currency">₹</span>
+                        <span class="price">40</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <button class="buy-btn">
+                        <span>Buy Now</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- ZEE5 -->
+            <div class="product-card" onclick="redirectToWhatsApp('ZEE5 - 1 Year', '₹250')">
+                <div class="card-header">
+                    <div class="product-icon-wrapper">
+                        <img src="https://logo.clearbit.com/zee5.com" alt="ZEE5" class="product-icon" onerror="this.src='https://cdn-icons-png.flaticon.com/512/732/732228.png'">
+                    </div>
+                    <div class="badge best-value">Best Value</div>
+                </div>
+                <div class="card-body">
+                    <h2>ZEE5</h2>
+                    <p class="duration">1 Year Subscription</p>
+                    <div class="features">
+                        <span class="feature">Live TV channels</span>
+                        <span class="feature">Original content</span>
+                        <span class="feature">Multi-language support</span>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="price-container">
+                        <span class="currency">₹</span>
+                        <span class="price">250</span>
+                        <span class="period">/year</span>
+                    </div>
+                    <button class="buy-btn">
+                        <span>Buy Now</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Canva Pro -->
+            <div class="product-card" onclick="redirectToWhatsApp('Canva Pro - 1 Year', '₹50')">
+                <div class="card-header">
+                    <div class="product-icon-wrapper">
+                        <img src="https://logo.clearbit.com/canva.com" alt="Canva Pro" class="product-icon" onerror="this.src='https://cdn-icons-png.flaticon.com/512/5968/5968517.png'">
+                    </div>
+                    <div class="badge best-value">Best Value</div>
+                </div>
+                <div class="card-body">
+                    <h2>Canva Pro</h2>
+                    <p class="duration">1 Year Subscription</p>
+                    <div class="features">
+                        <span class="feature">100M+ premium assets</span>
+                        <span class="feature">Brand kit included</span>
+                        <span class="feature">Magic resize</span>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="price-container">
+                        <span class="currency">₹</span>
+                        <span class="price">50</span>
+                        <span class="period">/year</span>
+                    </div>
+                    <button class="buy-btn">
+                        <span>Buy Now</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- LinkedIn Career -->
+            <div class="product-card" onclick="redirectToWhatsApp('LinkedIn Career - 3 Months', '₹500')">
+                <div class="card-header">
+                    <div class="product-icon-wrapper">
+                        <img src="https://logo.clearbit.com/linkedin.com" alt="LinkedIn Career" class="product-icon" onerror="this.src='https://cdn-icons-png.flaticon.com/512/174/174857.png'">
+                    </div>
+                </div>
+                <div class="card-body">
+                    <h2>LinkedIn Career</h2>
+                    <p class="duration">3 Months Subscription</p>
+                    <div class="features">
+                        <span class="feature">Who's viewed your profile</span>
+                        <span class="feature">InMail messages</span>
+                        <span class="feature">Job insights</span>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="price-container">
+                        <span class="currency">₹</span>
+                        <span class="price">500</span>
+                        <span class="period">/3 months</span>
+                    </div>
+                    <button class="buy-btn">
+                        <span>Buy Now</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- LinkedIn Business -->
+            <div class="product-card" onclick="redirectToWhatsApp('LinkedIn Business - 3 Months', '₹600')">
+                <div class="card-header">
+                    <div class="product-icon-wrapper">
+                        <img src="https://logo.clearbit.com/linkedin.com" alt="LinkedIn Business" class="product-icon" onerror="this.src='https://cdn-icons-png.flaticon.com/512/174/174857.png'">
+                    </div>
+                </div>
+                <div class="card-body">
+                    <h2>LinkedIn Business</h2>
+                    <p class="duration">3 Months Subscription</p>
+                    <div class="features">
+                        <span class="feature">Advanced search filters</span>
+                        <span class="feature">Business insights</span>
+                        <span class="feature">Lead generation tools</span>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="price-container">
+                        <span class="currency">₹</span>
+                        <span class="price">600</span>
+                        <span class="period">/3 months</span>
+                    </div>
+                    <button class="buy-btn">
+                        <span>Buy Now</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- ChatGPT Plus -->
+            <div class="product-card" onclick="redirectToWhatsApp('ChatGPT Plus - 1 Month (on your mail)', '₹200')">
+                <div class="card-header">
+                    <div class="product-icon-wrapper">
+                        <img src="https://logo.clearbit.com/openai.com" alt="ChatGPT Plus" class="product-icon" onerror="this.src='https://cdn-icons-png.flaticon.com/512/5968/5968435.png'">
+                    </div>
+                    <div class="badge">New</div>
+                </div>
+                <div class="card-body">
+                    <h2>ChatGPT Plus</h2>
+                    <p class="duration">1 Month Subscription</p>
+                    <div class="features">
+                        <span class="feature">GPT-4 access</span>
+                        <span class="feature">Faster responses</span>
+                        <span class="feature">Delivered to your email</span>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="price-container">
+                        <span class="currency">₹</span>
+                        <span class="price">200</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <button class="buy-btn">
+                        <span>Buy Now</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <footer>
+            <div class="footer-content">
+                <p>Click on any product card to contact us on WhatsApp</p>
+                <div class="footer-divider"></div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
